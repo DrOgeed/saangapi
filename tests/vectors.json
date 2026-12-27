@@ -1,0 +1,107 @@
+{
+  "about": "What Saangapi must read, checked by hand. now is Sunday 27 December 2026, six in the morning. Each phrase lists its readings, the likeliest first. An empty list is a date that does not exist, an object a length of time. One reading means sure, unless clash is named.",
+  "now": "2026-12-27T06:00",
+  "cases": [
+    {"text": "Mkutano ni kesho saa tatu asubuhi.", "found": {"kesho saa tatu asubuhi": ["2026-12-28T09:00"]}},
+    {"text": "saa mbili asubuhi kesho", "found": {"saa mbili asubuhi kesho": ["2026-12-28T08:00"]}},
+    {"text": "Jumatatu, saa nne za asubuhi", "found": {"Jumatatu, saa nne za asubuhi": ["2026-12-28T10:00"]}},
+    {"text": "saa tatu", "found": {"saa tatu": ["2026-12-27T09:00", "2026-12-27T21:00"]}},
+
+    {"text": "kesho saa 3 asubuhi", "found": {"kesho saa 3 asubuhi": ["2026-12-28T09:00"]}},
+    {"text": "kesho saa 8 asubuhi", "found": {"kesho saa 8 asubuhi": ["2026-12-28T08:00"]}},
+    {"text": "kesho saa 5 asubuhi", "found": {"kesho saa 5 asubuhi": ["2026-12-28T11:00", "2026-12-28T05:00"]}},
+    {"text": "kesho saa 8 mchana", "found": {"kesho saa 8 mchana": ["2026-12-28T14:00"]}},
+    {"text": "kesho saa 2 mchana", "found": {"kesho saa 2 mchana": ["2026-12-28T14:00"]}},
+    {"text": "kesho saa 3 usiku", "found": {"kesho saa 3 usiku": ["2026-12-28T21:00", "2026-12-29T03:00", "2026-12-28T03:00"]}},
+    {"text": "kesho saa 9 usiku", "found": {"kesho saa 9 usiku": ["2026-12-28T21:00", "2026-12-29T03:00", "2026-12-28T03:00"]}},
+    {"text": "kesho saa 3", "found": {"kesho saa 3": ["2026-12-28T09:00", "2026-12-28T15:00", "2026-12-28T21:00", "2026-12-28T03:00"]}},
+    {"text": "kesho saa 14:30", "found": {"kesho saa 14:30": ["2026-12-28T14:30"]}},
+    {"text": "kesho 08:30", "found": {"kesho 08:30": ["2026-12-28T08:30"]}},
+    {"text": "kesho 8:30 pm", "found": {"kesho 8:30 pm": ["2026-12-28T20:30"]}},
+    {"text": "kesho saa 2.30 usiku a", "found": {"kesho saa 2.30 usiku": ["2026-12-28T20:30", "2026-12-29T02:30", "2026-12-28T02:30"]}},
+    {"text": "kesho saa 1400", "found": {"kesho saa 1400": ["2026-12-28T14:00"]}},
+
+    {"text": "leo saa sita usiku", "found": {"leo saa sita usiku": ["2026-12-28T00:00", "2026-12-27T00:00"]}},
+    {"text": "leo saa saba usiku", "found": {"leo saa saba usiku": ["2026-12-28T01:00", "2026-12-27T01:00"]}},
+    {"text": "saa saba usiku wa kuamkia Jumatatu", "found": {"saa saba usiku wa kuamkia Jumatatu": ["2026-12-28T01:00"]}},
+    {"text": "saa tatu usiku wa kuamkia Jumatatu", "found": {"saa tatu usiku wa kuamkia Jumatatu": ["2026-12-27T21:00"]}},
+    {"text": "Ajali ilitokea usiku wa kuamkia leo", "found": {"usiku wa kuamkia leo": ["2026-12-26T19:00"]}},
+    {"text": "saa nane usiku wa manane", "prefer": "future", "found": {"saa nane usiku wa manane": ["2026-12-28T02:00"]}},
+
+    {"text": "jana jioni", "found": {"jana jioni": ["2026-12-26T16:00"]}},
+    {"text": "juzi", "found": {"juzi": ["2026-12-25T00:00"]}},
+    {"text": "kesho kutwa mchana", "found": {"kesho kutwa mchana": ["2026-12-29T12:00"]}},
+    {"text": "keshokutwa", "found": {"keshokutwa": ["2026-12-29T00:00"]}},
+    {"text": "jioni hii", "found": {"jioni hii": ["2026-12-27T16:00"]}},
+
+    {"text": "Ijumaa", "found": {"Ijumaa": ["2027-01-01T00:00"]}},
+    {"text": "Ijumaa", "prefer": "past", "found": {"Ijumaa": ["2026-12-25T00:00"]}},
+    {"text": "Ijumaa iliyopita", "found": {"Ijumaa iliyopita": ["2026-12-25T00:00"]}},
+    {"text": "Jumapili", "found": {"Jumapili": ["2026-12-27T00:00", "2027-01-03T00:00"]}},
+    {"text": "Jumapili ijayo", "found": {"Jumapili ijayo": ["2027-01-03T00:00"]}},
+    {"text": "Jumatano ya wiki ijayo", "found": {"Jumatano ya wiki ijayo": ["2026-12-30T00:00"]}},
+    {"text": "wiki iliyopita", "found": {"wiki iliyopita": ["2026-12-14T00:00"]}},
+
+    {"text": "tarehe 5 Januari 2027", "found": {"tarehe 5 Januari 2027": ["2027-01-05T00:00"]}},
+    {"text": "tarehe tano mwezi wa kwanza", "found": {"tarehe tano mwezi wa kwanza": ["2027-01-05T00:00"]}},
+    {"text": "tarehe ishirini na tano mwezi wa kumi na mbili mwaka elfu mbili ishirini na sita", "found": {"tarehe ishirini na tano mwezi wa kumi na mbili mwaka elfu mbili ishirini na sita": ["2026-12-25T00:00"]}},
+    {"text": "tarehe mosi Juni", "found": {"tarehe mosi Juni": ["2027-06-01T00:00"]}},
+    {"text": "tarehe 25 Desemba", "found": {"tarehe 25 Desemba": ["2027-12-25T00:00"]}},
+    {"text": "tarehe 25 Desemba", "prefer": "past", "found": {"tarehe 25 Desemba": ["2026-12-25T00:00"]}},
+    {"text": "tarehe 5", "found": {"tarehe 5": ["2027-01-05T00:00"]}},
+    {"text": "tarehe 5/1/2027 saa mbili asubuhi", "found": {"tarehe 5/1/2027 saa mbili asubuhi": ["2027-01-05T08:00"]}},
+    {"text": "2027-01-05", "found": {"2027-01-05": ["2027-01-05T00:00"]}},
+    {"text": "Januari 5, 2027", "found": {"Januari 5, 2027": ["2027-01-05T00:00"]}},
+    {"text": "mwezi ujao tarehe 5", "found": {"mwezi ujao tarehe 5": ["2027-01-05T00:00"]}},
+    {"text": "mwezi wa tatu", "found": {"mwezi wa tatu": ["2027-03-01T00:00"]}},
+    {"text": "mwaka jana", "found": {"mwaka jana": ["2025-01-01T00:00"]}},
+    {"text": "tarehe 29 Februari", "found": {"tarehe 29 Februari": ["2028-02-29T00:00"]}},
+    {"text": "tarehe 31 Aprili", "found": {"tarehe 31 Aprili": []}},
+    {"text": "tarehe 30 mwezi wa pili 2027", "found": {"tarehe 30 mwezi wa pili 2027": []}},
+    {"text": "Jumanne tarehe 5 Januari 2027", "found": {"Jumanne tarehe 5 Januari 2027": ["2027-01-05T00:00"]}},
+    {"text": "Jumatatu tarehe 5 Januari 2027", "clash": true, "found": {"Jumatatu tarehe 5 Januari 2027": ["2027-01-05T00:00"]}},
+
+    {"text": "baada ya siku tatu", "found": {"baada ya siku tatu": ["2026-12-30T00:00"]}},
+    {"text": "baada ya siku tatu saa mbili asubuhi", "found": {"baada ya siku tatu saa mbili asubuhi": ["2026-12-30T08:00"]}},
+    {"text": "wiki mbili zilizopita", "found": {"wiki mbili zilizopita": ["2026-12-13T00:00"]}},
+    {"text": "miezi miwili ijayo", "found": {"miezi miwili ijayo": ["2027-02-27T00:00"]}},
+    {"text": "dakika kumi zilizopita", "found": {"dakika kumi zilizopita": ["2026-12-27T05:50"]}},
+    {"text": "nusu saa iliyopita", "found": {"nusu saa iliyopita": ["2026-12-27T05:30"]}},
+    {"text": "baada ya saa mbili", "found": {"baada ya saa mbili": ["2026-12-27T08:00", "2026-12-27T20:00"]}},
+    {"text": "baada ya saa tatu", "found": {"baada ya saa tatu": ["2026-12-27T09:00", "2026-12-27T21:00"]}},
+    {"text": "baada ya saa mbili usiku", "found": {"saa mbili usiku": ["2026-12-27T20:00"]}},
+    {"text": "sasa hivi", "found": {"sasa hivi": ["2026-12-27T06:00"]}},
+
+    {"text": "Tulingoja kwa saa mbili", "found": {"kwa saa mbili": {"hour": 2}}},
+    {"text": "masaa mawili na nusu", "found": {"masaa mawili na nusu": {"minute": 150}}},
+    {"text": "dakika 30", "found": {"dakika 30": {"minute": 30}}},
+    {"text": "ndani ya siku saba", "found": {"ndani ya siku saba": {"day": 7}}},
+
+    {"text": "kesho saa mbili hadi saa nne asubuhi", "found": {"kesho saa mbili": ["2026-12-28T08:00"], "saa nne asubuhi": ["2026-12-28T10:00"]}},
+    {"text": "saa 2 hadi 4 asubuhi kesho", "found": {"saa 2": ["2026-12-28T08:00"], "4 asubuhi kesho": ["2026-12-28T10:00"]}},
+    {"text": "leo kati ya saa tano na saa saba mchana", "found": {"leo": ["2026-12-27T00:00"], "saa tano": ["2026-12-27T11:00"], "saa saba mchana": ["2026-12-27T13:00"]}},
+    {"text": "leo saa mbili usiku hadi saa nane usiku", "found": {"leo saa mbili usiku": ["2026-12-27T20:00"], "saa nane usiku": ["2026-12-28T02:00"]}},
+    {"text": "Kesho tutakutana Kisumu saa nne asubuhi.", "found": {"Kesho": ["2026-12-28T00:00"], "saa nne asubuhi": ["2026-12-28T10:00"]}},
+    {"text": "Mkutano ni Jumanne. Nitalala saa nne usiku.", "found": {"Jumanne": ["2026-12-29T00:00"], "saa nne usiku": ["2026-12-27T22:00"]}},
+
+    {"text": "Habari za asubuhi, saa ngapi?", "found": {}},
+    {"text": "Bei ni 2.50 na uzito ni kilo 14.30", "found": {}},
+    {"text": "Watu 25 walinunua saa za mkono", "found": {}},
+    {"text": "saa 25", "found": {}},
+    {"text": "Alikuja siku moja", "found": {}}
+  ],
+  "numbers": {
+    "elfu mbili mia tano": [2500], "elfu ishirini na tano": [25000, 20005], "elfu moja na tano": [1005], "elfu mia moja": [100000], "laki mbili na nusu": [250000],
+    "milioni mbili na laki tano": [2500000], "elfu moja mia tisa tisini na tisa": [1999], "mia mbili hamsini na tatu": [253], "elfu 5": [5000], "1,500": [1500], "sifuri": [0], "tano mbili": [], "habari": []
+  },
+  "say": {
+    "2026-12-27T08:30": "leo saa mbili na nusu asubuhi", "2026-12-28T21:00": "kesho saa tatu usiku", "2026-12-28T01:15": "saa saba na robo usiku wa kuamkia kesho",
+    "2026-12-26T15:45": "jana saa kumi kasorobo mchana", "2027-01-05T12:05": "Jumanne tarehe 5 Januari 2027 saa sita na dakika 5 mchana", "2026-12-30T05:00": "Jumatano tarehe 30 Desemba saa kumi na moja alfajiri"
+  },
+  "ask": {
+    "kesho saa 5 asubuhi": "Unamaanisha kesho saa tano asubuhi (11:00) au kesho saa kumi na moja alfajiri (5:00)?",
+    "kesho saa tatu asubuhi": "",
+    "Jumatatu tarehe 5 Januari 2027": "Tarehe 5 Januari 2027 ni Jumanne. Ulimaanisha siku gani?",
+    "tarehe 31 Aprili": "Hakuna tarehe hiyo kwenye kalenda. Ulimaanisha tarehe gani?"
+  }
+}

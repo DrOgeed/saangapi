@@ -1,0 +1,42 @@
+name: ci
+on:
+  push: { branches: [main] }
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  python:
+    runs-on: ubuntu-24.04  # newer images have no Python 3.9
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.9", "3.10", "3.11", "3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with: { python-version: "${{ matrix.python }}" }
+      - run: python -m pip install . pytest
+      - run: python -m pytest -q
+      - run: saangapi "kesho saa tatu asubuhi"
+  javascript:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [18, 20, 22, 24]
+        zone: [UTC, Africa/Nairobi, America/St_Johns]
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with: { node-version: "${{ matrix.node }}" }
+      - run: npm test
+        env: { TZ: "${{ matrix.zone }}" }
+  same-answers:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.13" }
+      - uses: actions/setup-node@v6
+        with: { node-version: 22 }
+      - run: python tests/fuzz.py 30000 ${{ github.run_number }}

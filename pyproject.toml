@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "saangapi"
+version = "0.1.0"
+description = "Reads and writes times and dates in Swahili, on the Swahili clock and the international one."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE.md"]
+authors = [{ name = "Edwin Mwema Ogeto" }]
+keywords = ["swahili", "kiswahili", "date", "time", "parser", "nlp", "chatbot"]
+classifiers = ["Programming Language :: Python :: 3", "Natural Language :: Swahili", "Topic :: Text Processing :: Linguistic"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+saangapi = "saangapi.cli:main"
+
+[project.urls]
+Source = "https://github.com/DrOgeed/saangapi"
+
+[tool.setuptools]
+package-dir = { "" = "python" }
+packages = ["saangapi"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

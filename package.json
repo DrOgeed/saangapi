@@ -1,0 +1,15 @@
+{
+  "name": "saangapi",
+  "version": "0.1.0",
+  "description": "Reads and writes times and dates in Swahili, on the Swahili clock and the international one.",
+  "type": "module",
+  "exports": { ".": { "types": "./js/index.d.ts", "default": "./js/index.js" } },
+  "types": "./js/index.d.ts",
+  "files": ["js"],
+  "scripts": { "test": "node --test tests/vectors.test.js" },
+  "engines": { "node": ">=18" },
+  "keywords": ["swahili", "kiswahili", "date", "time", "parser", "natural-language", "chatbot"],
+  "author": "Edwin Mwema Ogeto",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "repository": "github:DrOgeed/saangapi"
+}
