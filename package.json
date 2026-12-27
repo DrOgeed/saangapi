@@ -10,6 +10,6 @@
   "engines": { "node": ">=18" },
   "keywords": ["swahili", "kiswahili", "date", "time", "parser", "natural-language", "chatbot"],
   "author": "Edwin Mwema Ogeto",
-  "license": "PolyForm-Noncommercial-1.0.0",
+  "license": "MIT",
   "repository": "github:DrOgeed/saangapi"
 }

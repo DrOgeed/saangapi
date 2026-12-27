@@ -155,4 +155,4 @@ python tests/fuzz.py 20000 1  # both, compared
 
 ## Licence
 
-Free for personal, research, educational and other noncommercial use under the [PolyForm Noncommercial License](LICENSE.md). To use it in or for a business, open an issue to ask for a commercial licence.
+[MIT](LICENSE). Free for any use, business included, as long as the copyright notice stays with it.

@@ -8,8 +8,8 @@ version = "0.1.0"
 description = "Reads and writes times and dates in Swahili, on the Swahili clock and the international one."
 readme = "README.md"
 requires-python = ">=3.9"
-license = "PolyForm-Noncommercial-1.0.0"
-license-files = ["LICENSE.md"]
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Edwin Mwema Ogeto" }]
 keywords = ["swahili", "kiswahili", "date", "time", "parser", "nlp", "chatbot"]
 classifiers = ["Programming Language :: Python :: 3", "Natural Language :: Swahili", "Topic :: Text Processing :: Linguistic"]
